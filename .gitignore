@@ -1,3 +1,6 @@
+﻿# claude code
+.claude
+
 # Logs
 logs
 *.log
@@ -309,6 +312,7 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 /backend/data/*
+/backend/app/db/*
 /backend/static/*
 /backend/note_tasks.db
 /backend/bin/
