@@ -13,7 +13,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__fil
 DATA_DIR_NAME = os.getenv("DATA_DIR", "data")
 DATA_DIR = os.path.join(BASE_DIR, DATA_DIR_NAME)
 SAVE_PATH = os.path.join(DATA_DIR, "note_output")
-IMAGE_BASE_URL = os.getenv("IMAGE_BASE_URL")
+IMAGE_BASE_URL = os.getenv("IMAGE_BASE_URL") or "static/screenshots"
 STATIC_BASE = os.path.join(BASE_DIR, IMAGE_BASE_URL)
 
 
